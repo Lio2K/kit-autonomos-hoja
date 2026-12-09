@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lio2k.github.io/kit-autonomos-hoja/sitemap.xml

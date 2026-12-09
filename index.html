@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoja de registro y cálculo para autónomos (303, 130 y 349) · 12 €</title>
+<meta name="description" content="Idea de hoja de Excel / Google Sheets para ordenar tus facturas y los datos de los modelos 303, 130 y 349. Aún no está a la venta: esta página mide el interés.">
+<link rel="canonical" href="https://lio2k.github.io/kit-autonomos-hoja/">
+<style>
+:root{--tinta:#14213d;--suave:#4a5568;--fondo:#fff;--panel:#f3f5f9;--linea:#d5dbe6;--acento:#1747c7;--acento-osc:#0f3299;--aviso:#fff2a8;--r:12px;--r-s:8px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tinta);background:var(--fondo)}
+.envuelve{max-width:720px;margin:0 auto;padding:0 16px}
+a{color:var(--acento)}
+a:focus-visible,button:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.salto{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 12px;z-index:9}
+.salto:focus{left:8px}
+header.cabeza{padding:32px 0 24px}
+.etiqueta{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--acento-osc);background:#e6ecfb;border-radius:99px;padding:4px 12px;margin:0 0 16px}
+h1{font-size:28px;line-height:1.2;margin:0 0 16px;letter-spacing:-.01em}
+.sub{font-size:18px;color:var(--suave);margin:0}
+section{padding:24px 0;border-top:1px solid var(--linea)}
+h2{font-size:24px;line-height:1.25;margin:0 0 16px}
+p{margin:0 0 16px}
+ul{margin:0 0 16px;padding-left:24px}
+li{padding:2px 0}
+.nota{font-size:14px;color:var(--suave)}
+.precio{font-size:32px;font-weight:700;margin:0 0 4px}
+.estado{background:var(--aviso);border:1px solid #d9c24a;border-radius:var(--r-s);padding:16px;margin:0 0 16px}
+.descargo{background:var(--panel);border-left:4px solid var(--acento);border-radius:var(--r-s);padding:16px}
+.descargo h2{margin-top:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:var(--r-s);font:600 16px/1 inherit;font-family:inherit;cursor:pointer;border:2px solid var(--acento);background:var(--acento);color:#fff;transition:background-color .2s}
+.btn:hover{background:var(--acento-osc)}
+#gracias{margin:16px 0 0;padding:16px;background:#d7f0dd;border-radius:var(--r-s);font-weight:600}
+[hidden]{display:none!important}
+footer{border-top:1px solid var(--linea);padding:24px 0 48px;font-size:14px;color:var(--suave)}
+@media (min-width:720px){h1{font-size:32px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="salto" href="#contenido">Ir al contenido</a>
+
+<header class="cabeza"><div class="envuelve">
+<p class="etiqueta">Idea en estudio · aún no está a la venta</p>
+<h1>Una hoja de registro y cálculo para autónomos: tus facturas ordenadas y los datos de los modelos 303, 130 y 349 a mano</h1>
+<p class="sub">Excel / Google Sheets, pago único de 12 €. Hoy es solo una idea: esta página sirve para saber si interesa.</p>
+</div></header>
+
+<main id="contenido"><div class="envuelve">
+
+<section aria-labelledby="para-quien">
+<h2 id="para-quien">Para quién sería</h2>
+<ul>
+<li>Autónomos que acaban de empezar y no tienen gestor.</li>
+<li>Freelancers con clientes de la Unión Europea que necesitan llevar ordenadas sus operaciones intracomunitarias (modelo 349).</li>
+<li>Quien prefiere una hoja de cálculo sencilla antes que contratar un programa de facturación de pago mensual.</li>
+</ul>
+</section>
+
+<section aria-labelledby="que-es">
+<h2 id="que-es">Qué sería</h2>
+<p>Una hoja propia de registro y cálculo, con pestañas para anotar facturas emitidas y recibidas y un resumen trimestral con los importes que luego tú trasladas a los modelos 303 (IVA), 130 (pago fraccionado del IRPF) y 349 (operaciones intracomunitarias). Funcionaría en Excel y en Google Sheets, con las fórmulas a la vista.</p>
+<p class="nota">Es una herramienta para registrar y calcular. No es una guía de cómo declarar y no te dice qué tienes que pagar.</p>
+</section>
+
+<section aria-labelledby="no-cubre">
+<h2 id="no-cubre">Qué NO cubriría</h2>
+<ul>
+<li>No presenta ningún modelo ni se conecta con la Agencia Tributaria.</li>
+<li>No cubre el recargo de equivalencia ni el régimen de módulos (estimación objetiva).</li>
+<li>No cubre sociedades ni regímenes forales o territorios con IVA propio.</li>
+<li>No decide qué régimen o qué obligaciones te corresponden, ni sustituye a un gestor o asesor.</li>
+<li>No es un programa de facturación: no genera facturas con validez legal ni las envía.</li>
+</ul>
+</section>
+
+<section aria-labelledby="descargo-t"><div class="descargo">
+<h2 id="descargo-t">Descargo</h2>
+<p style="margin:0">Herramienta de cálculo y registro; no constituye asesoramiento fiscal, contable ni jurídico. Cada persona es responsable de sus declaraciones y de comprobar los datos con la normativa vigente o con un profesional.</p>
+</div></section>
+
+<section aria-labelledby="precio-t">
+<h2 id="precio-t">Precio</h2>
+<p class="precio">12 €</p>
+<p class="nota">Pago único previsto, sin suscripción. Precio orientativo: todavía no se puede comprar.</p>
+
+<div class="estado" role="note">
+<p style="margin:0"><strong>Aún no está a la venta.</strong> La hoja no está terminada y no se cobra nada. Si pulsas el botón no se te pide ningún dato ni se te contacta: solo se cuenta el clic para medir cuánta gente tiene interés.</p>
+</div>
+
+<button type="button" class="btn" id="lo-quiero">Lo quiero</button>
+<p id="gracias" role="status" aria-live="polite" hidden>Aún no está a la venta, gracias por tu interés</p>
+</section>
+
+</div></main>
+
+<footer><div class="envuelve">
+<p>© 2026 · Titular: Lio2K · Esta página no recoge datos personales ni usa cookies. Mide visitas sin identificarte con <a href="https://www.goatcounter.com/" rel="noopener">GoatCounter</a>.</p>
+</div></footer>
+
+<script>
+(function(){
+  var b=document.getElementById('lo-quiero'),g=document.getElementById('gracias');
+  b.addEventListener('click',function(){
+    try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({event:true,path:'lo-quiero-kit-autonomos',title:'Lo quiero (kit autónomos)'});}}catch(e){}
+    g.hidden=false;
+    b.hidden=true;
+  });
+})();
+</script>
+<script data-goatcounter="https://planificador-aux-estado.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
